@@ -34,4 +34,6 @@ Puedes utilizarlo como referencia para estudiar los algoritmos de búsqueda de c
 
 ## 👨‍🏫 Autor
 
+Sebastian Ferreira Martinez
+
 Proyecto desarrollado como material de apoyo para la materia **Inteligencia Artificial Aplicada en Videojuegos**, de la carrera de **Ingeniería en Videojuegos**.
